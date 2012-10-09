@@ -9,15 +9,12 @@ Points of Agreement
 * T? indicates an option T
 
 Example
-`
-interface Stack
 
-    type T
-    prop top : T?
-    def push(T)
-    def pop() : T?
-
-`
+    interface Stack
+        type T
+        prop top : T?
+        def push(T)
+        def pop() : T?
 
 Questions
 * how to define type parameters?
