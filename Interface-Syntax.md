@@ -11,10 +11,12 @@ Points of Agreement
 Example
 `
 interface Stack
+
     type T
     prop top : T?
     def push(T)
     def pop() : T?
+
 `
 
 Questions
