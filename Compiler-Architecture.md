@@ -22,3 +22,4 @@
      * Keyword extensibility and keyword-based parsing
      * Symbol resolution, and types of symbols, is done as part of parsing
         * Issue: need to resolve types of all declarations before parsing any definitions.  Type resolution may be recursive and thus must be done lazily/on-demand.
+        * Furthermore, resolving the type of a declaration before parsing its definition is not (obviously) compatible with type inference for vals.  Can make exceptions for some easy things.  Could integrate the parsing of val declarations into the lazy type resolution procedure.
