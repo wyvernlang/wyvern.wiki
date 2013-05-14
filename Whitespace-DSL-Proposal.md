@@ -42,10 +42,19 @@ f e1
   e3
 
 -- DSL in argument function call
+-- equiv to f e1 (e2 `d1`) e3
 f e1
   e2 ~
       d1
   e3
+
+-- nested calls
+-- equiv to f e1 (e2 e3 e4) e5
+f e1
+  e2
+    e3
+    e4
+  e5
 
 -- multi-argument, sequential multi-DSL
 f ~
