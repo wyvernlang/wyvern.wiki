@@ -68,12 +68,4 @@ f ~
     d1
   ~
     d2
-
--- could use ~ as generic argument separator
--- if not followed by a newline
-f
-  e1
-  e2 ~ e3
-  e4
--- equivalent to f e1 e2 e3 e4
 ```
