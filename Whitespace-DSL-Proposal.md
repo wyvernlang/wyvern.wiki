@@ -56,6 +56,13 @@ f e1
     e4
   e5
 
+-- probably a syntax error
+-- (wrong number of spaces after ~)
+f e1
+  e2 ~
+    d1
+  e3
+
 -- multi-argument, sequential multi-DSL
 f ~
     d1
