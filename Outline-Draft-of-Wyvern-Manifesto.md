@@ -35,7 +35,18 @@ The goal of the Wyvern programming language is to make software engineers more e
 
 * Following usability principles to ensure that the facilities above enhance developer productivity rather than interfere with it.
 
-# PRINCIPLES: What language design principles does Wyvern follow in order to achieve those goals?
+# PRINCIPLES: What design principles does Wyvern follow in order to achieve those goals?
+
+* Rigorous and powerful properties.  Compare Wyvern's pure data structures to C++'s non-rigorous const.  Also compare them to weaker properties such as final fields.  PL theory to the rescue!
+
+* Understanding of large-scale development principles.  SE theory to the rescue!
+
+* Local reasoning.  Design declared locally, enforced globally.
+Errors are purely local, except for referring to definitions that either surround or are explicitly referenced in the code that triggered the error.
+
+* Predictable.  All checking algorithms should be decidable (thus Julian's work) so they do not fail in unexpected (and hard-to-solve) ways.  Locality (above) helps with this.  HCI theory to the rescue!
+
+TODO: More here...also organize into top-level groupings.
 
 # DESIGN: What are the most important concrete aspects of Wyvern's design?
 
