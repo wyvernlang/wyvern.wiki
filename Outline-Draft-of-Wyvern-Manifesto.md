@@ -15,7 +15,28 @@ However, expressing and enforcing design at larger scales requires more:
 
 * Enforcing other forms of architectural constraints, such as requiring map-reduce tasks to be idempotent [Dean and Ghemawat, 2004], or requiring all network communication to use a certain protocol (e.g. HTTP for REST [Roy Fielding, 2000]).
 
-Less organized below here
+
+## Can't we just extend an existing language?
+
+It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.  However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.  For example, capability-safety is one innovation we are considering in Wyvern, as discussed below.  Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [Joe-E], a barrier to use almost as large as adopting a new language.  With a newly designed language, we can focus on solutions to the problem that not only solve the problem more elegantly, but are also conceptually closer to today's engineering practice, increasing usability (one of Wyvern's major goals, see below).
+
+Capability-safety is just one example; module systems, extensible notation facilities, and means of reasoning about state are all areas where we believe that a from-scratch language design can make fundamental advances over building on today's languages.  Even if we could design one of these on top of a carefully-chosen existing language, these dimensions work together: for example, our module system, our capability safety approach and our language extension mechanisms each gain from being able to rely on the design of the others.  The sum is greater than the parts, and making all of these advances while also dealing with the design mistakes in legacy languages would result in an unusable system.
+
+Finally, we expect that new languages will be developed and popularized in the future, as they have throughout computing history thus far. The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
+
+
+# GOALS: What is Wyvern supposed to be good for?
+
+# PRINCIPLES: What design principles does Wyvern follow in order to achieve those goals?
+
+# DESIGN: What are the most important concrete aspects of Wyvern's design?
+
+# RATIONALE: How does Wyvern's design derive from the goals and principles?
+
+# FUTURE AND RATIONALE: What is the future for Wyvern, and how does that derive from the goals and principles?
+
+
+Notes below here
 =========================
 
 * **Hierarchical and graph-based information hiding**.  TODO.  Hierarchy lie ML modules.  graph-based like module dependencies, e.g. in Java 9.  But need to combine these.
@@ -28,14 +49,3 @@ Less organized below here
 
 Major industrial languages--we'll take Java as an example--don't even provide the ability to hide information hierarchically (even with Java 9's module support, you can't make a method public to a cluster of packages but private outside that, unless you hide the containing class to).  A few research languages (notably include ML) support hierarchical information hiding, but the module system is static, in that 
 
-## Can't we just extend an existing language?
-
-# GOALS: What is Wyvern supposed to be good for?
-
-# PRINCIPLES: What design principles does Wyvern follow in order to achieve those goals?
-
-# DESIGN: What are the most important concrete aspects of Wyvern's design?
-
-# RATIONALE: How does Wyvern's design derive from the goals and principles?
-
-# FUTURE AND RATIONALE: What is the future for Wyvern, and how does that derive from the goals and principles?
