@@ -22,12 +22,20 @@ It would be convenient to modify existing languages to make them better support 
 
 Capability-safety is just one example; module systems, extensible notation facilities, and means of reasoning about state are all areas where we believe that a from-scratch language design can make fundamental advances over building on today's languages.  Even if we could design one of these on top of a carefully-chosen existing language, these dimensions work together: for example, our module system, our capability safety approach and our language extension mechanisms each gain from being able to rely on the design of the others.  The sum is greater than the parts, and making all of these advances while also dealing with the design mistakes in legacy languages would result in an unusable system.
 
-Finally, we expect that new languages will be developed and popularized in the future, as they have throughout computing history thus far. The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
+Finally, we expect that new languages will be developed and popularized in the future, as they have throughout computing history thus far.  The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
 
 
 # GOALS: What is Wyvern supposed to be good for?
 
-# PRINCIPLES: What design principles does Wyvern follow in order to achieve those goals?
+The goal of the Wyvern programming language is to make software engineers more effective when doing large-scale software development.  Wyvern does this in three primary ways:
+
+* Allowing engineers to express design constraints that underlie critical system-level properties of the application.
+
+* Providing tools to rigorously enforcing those properties in the implementation of the system.
+
+* Following usability principles to ensure that the facilities above enhance developer productivity rather than interfere with it.
+
+# PRINCIPLES: What language design principles does Wyvern follow in order to achieve those goals?
 
 # DESIGN: What are the most important concrete aspects of Wyvern's design?
 
