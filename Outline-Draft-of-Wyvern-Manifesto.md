@@ -17,6 +17,7 @@ However, expressing and enforcing design at larger scales requires more:
 
 * Enforcing other forms of architectural constraints, such as requiring map-reduce tasks to be idempotent [Dean and Ghemawat, 2004], or requiring all network communication to use a certain protocol (e.g. HTTP for REST [Roy Fielding, 2000]).
 
+NOTE: Again this is talking about just one kind of mechanism: encapsulation. Why is this mechanism more important than others? Why is it particularly relevant to security?
 
 ## Can't we just extend an existing language?
 
