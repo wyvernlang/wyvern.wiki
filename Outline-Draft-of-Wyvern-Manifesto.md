@@ -19,6 +19,7 @@ However, expressing and enforcing design at larger scales requires more:
 
 NOTE: Again this is talking about just one kind of mechanism: encapsulation. Why is this mechanism more important than others? Why is it particularly relevant to security?
 
+
 ## Can't we just extend an existing language?
 
 It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.  However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.  For example, capability-safety is one innovation we are considering in Wyvern, as discussed below.  Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [Joe-E], a barrier to use almost as large as adopting a new language.  With a newly designed language, we can focus on solutions to the problem that not only solve the problem more elegantly, but are also conceptually closer to today's engineering practice, increasing usability (one of Wyvern's major goals, see below).
@@ -26,6 +27,8 @@ It would be convenient to modify existing languages to make them better support 
 Capability-safety is just one example; module systems, extensible notation facilities, and means of reasoning about state are all areas where we believe that a from-scratch language design can make fundamental advances over building on today's languages.  Even if we could design one of these on top of a carefully-chosen existing language, these dimensions work together: for example, our module system, our capability safety approach and our language extension mechanisms each gain from being able to rely on the design of the others.  The sum is greater than the parts, and making all of these advances while also dealing with the design mistakes in legacy languages would result in an unusable system.
 
 Finally, we expect that new languages will be developed and popularized in the future, as they have throughout computing history thus far.  The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
+
+NOTE: I thought the main reason Wyvern was designed from scratch is because of a “thought experiment” of what would happen if instead of productivity or performance, security was primary design goal for the language design decisions at every single decision point (to cite Bush ;-))?
 
 
 # GOALS: What is Wyvern supposed to be good for?
