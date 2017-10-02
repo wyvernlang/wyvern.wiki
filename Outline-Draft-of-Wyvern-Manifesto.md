@@ -7,6 +7,8 @@ Making sure that everyone on the team shares a design concept is difficult.
 Even if everyone knows what the design should be, in the course of implementation engineers may discover that this design needs to change, or may make mistakes in implementing it correctly.
 Therefore the design of the software as-implemented commonly diverges from the design as-intended, and as a result it fails to realize the critical engineering properties that the design was intended to achieve.
 
+NOTE: The above paragraph talks about enforcing architectural design for any kind of software. Isn’t this taking you away from the core business of web security? What is so different or special about web security that Wyvern solves up front, not a software architecture and design problem that it solves to deserve a title of “secure web language” not “architecture language”?
+
 Today's languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scales.
 Modern languages allow programmers to hide information that is internal to a module, which is useful at small scales of development.
 However, expressing and enforcing design at larger scales requires more:
