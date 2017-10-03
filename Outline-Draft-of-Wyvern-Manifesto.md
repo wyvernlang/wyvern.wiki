@@ -11,7 +11,7 @@ NOTE: The above paragraph talks about enforcing architectural design for any kin
 
 TODO: Security as a principle driver of Wyvern's design; should be more prominent.  High-level languages solve low-level security holes (buffer-overflows).  Others enforce particular security issues, at a high cost in usability (e.g. Jif).  Wyvern closes the low-level holes, but seeks general mechanisms that (A) are usable by programmers and (B) can be applied to a wide range of security-critical issues.  Examples: capability-based security, DSLs.
 
-ALTERNATE THEME: design-driven assurance
+ALTERNATE THEME: design-driven assurance.  architecture is an example of design (at the highest level), assurance generalizes security.
 
 Today's languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scales.
 Modern languages allow programmers to hide information that is internal to a module, which is useful at small scales of development.
