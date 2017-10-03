@@ -54,6 +54,14 @@ Errors are purely local, except for referring to definitions that either surroun
 
 TODO: More here...also organize into top-level groupings.
 
+# SCIENTIFIC APPROACH: What are the research goals for the Wyvern project, and how do we use PL research results in influencing the design of the language?
+
+TODO: research goals (overlaps some with discussion elsewhere)
+
+TODO: incorporating research in our design
+
+* Complimentary roles of experiment (Hanenberg-style - see Aug 2017 IEEE Computer article) and qualitative research methods
+
 # DESIGN: What are the most important concrete aspects of Wyvern's design?
 
 # RATIONALE: How does Wyvern's design derive from the goals and principles?
