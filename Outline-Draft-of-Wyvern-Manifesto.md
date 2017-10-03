@@ -61,6 +61,8 @@ Errors are purely local, except for referring to definitions that either surroun
 
 TODO: More here...also organize into top-level groupings.
 
+TODO: integrate security here too in a comprehensive way
+
 # SCIENTIFIC APPROACH: What are the research goals for the Wyvern project, and how do we use PL research results in influencing the design of the language?
 
 TODO: research goals (overlaps some with discussion elsewhere)
@@ -74,6 +76,8 @@ TODO: incorporating research in our design
 # RATIONALE: How does Wyvern's design derive from the goals and principles?
 
 # FUTURE AND RATIONALE: What is the future for Wyvern, and how does that derive from the goals and principles?
+
+Internet of things - enable (and constrain) interaction between modules in small devices; exist in a larger ecosystem and conform to the ecosystem's rules.  Enforce limits on devices.  ALEX: please flesh this out
 
 
 Notes below here
