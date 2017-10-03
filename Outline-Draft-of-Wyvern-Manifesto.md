@@ -23,6 +23,7 @@ However, expressing and enforcing design at larger scales requires more:
 
 NOTE: Again this is talking about just one kind of mechanism: encapsulation. Why is this mechanism more important than others? Why is it particularly relevant to security?
 
+Q: do we need to mention that s/w arch-based approaches, or model-based approaches, don't enforce architectural constraints, and/or restrict expressiveness too much?  A: yes, but perhaps outside the main line of argument?
 
 ## Can't we just extend an existing language?
 
