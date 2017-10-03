@@ -34,7 +34,7 @@ Finally, we expect that new languages will be developed and popularized in the f
 
 NOTE: I thought the main reason Wyvern was designed from scratch is because of a “thought experiment” of what would happen if instead of productivity or performance, security was primary design goal for the language design decisions at every single decision point (to cite Bush ;-))?
 
-Alex asks: why are the mechanisms in Wyvern not so restrictive that you can't express anything?  A: by departing from the restrictions of traditional programming language design, and that enables us to explore new portions of the PL design space that avoid an inevitable tradeoff between assurance and usability/expressiveness.
+Alex asks: why are the mechanisms in Wyvern not so restrictive that you can't express anything?  A: by departing from the restrictions of traditional programming language design, and that enables us to explore new portions of the PL design space that avoid an inevitable tradeoff between assurance and usability/expressiveness.  Concurrent efforts by large companies tend to be more conservative.  We also have a team with expertise that crosses PL/SE/HCI and is not prematurely tied to one paradigm.
 
 
 # GOALS: What is Wyvern supposed to be good for?
