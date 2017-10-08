@@ -1,7 +1,7 @@
 # Motivation
 
 Modern languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scale.
-The engineering properties of programs -- performance, maintainability, and security, among others -- derive from their design [Bass et al., Software Architecture in Practice].
+The engineering properties of programs - performance, maintainability, and security, among others - derive from their design [Bass et al., Software Architecture in Practice].
 
 Wyvern programming language was originally conceived in 2012 as a "thought experiment" of trying to design a programming language from scratch while prioritising security above all else for every fundamental language design decision.
 While we do prioritise security above programmer productivity and performance, we do not completely abandon the other goals outright as we want to create a language for the modern web (that includes a plethora of connected devices from IoT to Apps).
@@ -24,11 +24,11 @@ In the examples below we will show how we achieve some of these goals by utilisi
 Modern languages allow programmers to hide information that is internal to a module, which is useful at small scales of development.
 However, expressing and enforcing design at larger scales requires more:
 
-* Hiding information at a scale larger than one module [ML's hierarchical modules] and constraining how modules interact [Sullivan's design value of modularity] -- while also allowing modules to be loaded and linked dynamically [frameworks].
+* Hiding information at a scale larger than one module [ML's hierarchical modules] and constraining how modules interact [Sullivan's design value of modularity] - while also allowing modules to be loaded and linked dynamically [frameworks].
 
 * Enforcing other forms of architectural constraints, such as requiring map-reduce tasks to be idempotent [Dean and Ghemawat, 2004], or requiring all network communication to use a certain protocol (e.g. HTTP for REST [Roy Fielding, 2000]).
 
-Finally, we note that the existing model-based approaches or architecture control languages aim to *express* but not *enforce* architectural constraints -- the latter being one of the main goals of Wyvern.
+Finally, we note that the existing model-based approaches or architecture control languages aim to *express* but not *enforce* architectural constraints - the latter being one of the main goals of Wyvern.
 
 ## Can't we just extend an existing language?
 
