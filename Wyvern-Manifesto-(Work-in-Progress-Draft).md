@@ -1,33 +1,41 @@
-# MOTIVATION: Why another programming language?
+# Motivation
 
-The engineering properties of programs--performance, maintainability, and security, among others--derive from their design [Bass et al., Software Architecture in Practice].
-As programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
+Modern languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scale.
+The engineering properties of programs --- performance, maintainability, and security, among others --- derive from their design [Bass et al., Software Architecture in Practice].
+
+Wyvern programming language was originally conceived in 2012 as a "thought experiment" of trying to design a programming language from scratch while prioritising security above all else for every fundamental language design decision.
+While we do prioritise security above programmer productivity and performance, we do not completely abandon the other goals outright as we want to create a language for the modern web (that includes a plethora of connected devices from IoT to Apps).
+
+Our core observation, building on our experience in software engineering research was that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
+Hence, Wyvern's ultimate goal is: _design-driven assurance._
+Architecture is an example of design (at the highest level), and enforcing it at a programming language level would assure security guarantees (among others).
+
 Large programs are by necessity implemented by teams.
 Making sure that everyone on the team shares a design concept is difficult.
 Even if everyone knows what the design should be, in the course of implementation engineers may discover that this design needs to change, or may make mistakes in implementing it correctly.
 Therefore the design of the software as-implemented commonly diverges from the design as-intended, and as a result it fails to realize the critical engineering properties that the design was intended to achieve.
 
-NOTE: The above paragraph talks about enforcing architectural design for any kind of software. Isn’t this taking you away from the core business of web security? What is so different or special about web security that Wyvern solves up front, not a software architecture and design problem that it solves to deserve a title of “secure web language” not “architecture language”?
+Security is a principal driver of Wyvern's design.
+Existing high-level languages solve low-level security holes (e.g. buffer overflows).
+Others enforce particular security issues, at a high cost in usability (e.g. Jif).
+Wyvern aims to be a statically checked high level language that closes the low-level holes, but seeks general mechanisms that (A) are usable by programmers and (B) can be applied to a wide range of security-critical issues.
+In the examples below we will show how we achieve some of these goals by utilising type specific languages [Wyvern's ECOOP 2014 paper] in place of domain specific languages and building on top of a capability-based security for the Wyvern module system design [Wyvern's ECOOP 2017 paper].
 
-TODO: Security as a principle driver of Wyvern's design; should be more prominent.  High-level languages solve low-level security holes (buffer-overflows).  Others enforce particular security issues, at a high cost in usability (e.g. Jif).  Wyvern closes the low-level holes, but seeks general mechanisms that (A) are usable by programmers and (B) can be applied to a wide range of security-critical issues.  Examples: capability-based security, DSLs.
-
-ALTERNATE THEME: design-driven assurance.  architecture is an example of design (at the highest level), assurance generalizes security.
-
-Today's languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scales.
 Modern languages allow programmers to hide information that is internal to a module, which is useful at small scales of development.
 However, expressing and enforcing design at larger scales requires more:
 
-* Hiding information at a scale larger than one module [ML's hierarchical modules] and constraining how modules interact [Sullivan's design value of modularity] -- while also allowing modules to be loaded and linked dynamically [frameworks].
+* Hiding information at a scale larger than one module [ML's hierarchical modules] and constraining how modules interact [Sullivan's design value of modularity] --- while also allowing modules to be loaded and linked dynamically [frameworks].
 
 * Enforcing other forms of architectural constraints, such as requiring map-reduce tasks to be idempotent [Dean and Ghemawat, 2004], or requiring all network communication to use a certain protocol (e.g. HTTP for REST [Roy Fielding, 2000]).
 
-NOTE: Again this is talking about just one kind of mechanism: encapsulation. Why is this mechanism more important than others? Why is it particularly relevant to security?
-
-Q: do we need to mention that s/w arch-based approaches, or model-based approaches, don't enforce architectural constraints, and/or restrict expressiveness too much?  A: yes, but perhaps outside the main line of argument?
+Finally, we note that the existing model-based approaches or architecture control languages aim to *express* but not *enforce* architectural constraints --- the latter being one of the main goals of Wyvern.
 
 ## Can't we just extend an existing language?
 
-It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.  However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.  For example, capability-safety is one innovation we are considering in Wyvern, as discussed below.  Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [Joe-E], a barrier to use almost as large as adopting a new language.  With a newly designed language, we can focus on solutions to the problem that not only solve the problem more elegantly, but are also conceptually closer to today's engineering practice, increasing usability (one of Wyvern's major goals, see below).
+It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.
+However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.
+For example, capability-safety is one innovation we are applying in Wyvern.
+Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [Joe-E], a barrier to use almost as large as adopting a new language.  With a newly designed language, we can focus on solutions to the problem that not only solve the problem more elegantly, but are also conceptually closer to today's engineering practice, increasing usability (one of Wyvern's major goals, see below).
 
 Capability-safety is just one example; module systems, extensible notation facilities, and means of reasoning about state are all areas where we believe that a from-scratch language design can make fundamental advances over building on today's languages.  Even if we could design one of these on top of a carefully-chosen existing language, these dimensions work together: for example, our module system, our capability safety approach and our language extension mechanisms each gain from being able to rely on the design of the others.  The sum is greater than the parts, and making all of these advances while also dealing with the design mistakes in legacy languages would result in an unusable system.
 
