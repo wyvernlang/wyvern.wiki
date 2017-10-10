@@ -1,36 +1,39 @@
-# Design-Drive Assurance in Wyvern
+# Design-Driven Assurance in Wyvern
 
 ## Motivation
 
-Modern languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scale.
-The engineering properties of programs - performance, maintainability, and security, among others - derive from their design [Bass et al., Software Architecture in Practice].
+The Holy Grail of programming language design is to simultaneously support high productivity, assurance, and performance.  Achieving this quest is elusive, however, partly because these characteristics are in conflict: the control of low-level details that is useful for achieving performance can interfere with both productivity and assurance, while proving a complex program correct can be achieved only at very high cost in programmer time.  The Wyvern language aims to achieve very high assurance along with excellent productivity and adequate performance.  We believe Wyvern can achieve a high-water mark in combining these qualities by providing better support for expressing and enforcing large-scale design.
 
-Wyvern programming language was originally conceived in 2012 as a "thought experiment" of trying to design a programming language from scratch while prioritising security above all else for every fundamental language design decision.
-While we do prioritise security above programmer productivity and performance, we do not completely abandon the other goals outright as we want to create a language for the modern web (that includes a plethora of connected devices from IoT to Apps).
-
-Our core observation, building on our experience in software engineering research was that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
-Hence, Wyvern's ultimate goal is: _design-driven assurance._
-Architecture is an example of design (at the highest level), and enforcing it at a programming language level would assure security guarantees (among others).
-
-Large programs are by necessity implemented by teams.
-Making sure that everyone on the team shares a design concept is difficult.
+Support for expressing and enforcing design is important because it drives the engineering properties of programs: issues like performance, maintainability, and security, among others [Bass et al., Software Architecture in Practice].
+Our core observation, grounded in software engineering research and experience, is that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
+Large programs are by necessity implemented by teams, but making sure that everyone on the team shares a design concept is difficult.
 Even if everyone knows what the design should be, in the course of implementation engineers may discover that this design needs to change, or may make mistakes in implementing it correctly.
 Therefore the design of the software as-implemented commonly diverges from the design as-intended, and as a result it fails to realize the critical engineering properties that the design was intended to achieve.
 
-Security is a principal driver of Wyvern's design.
-Existing high-level languages solve low-level security holes (e.g. buffer overflows).
-Others enforce particular security issues, at a high cost in usability (e.g. Jif).
-Wyvern aims to be a statically checked high level language that closes the low-level holes, but seeks general mechanisms that (A) are usable by programmers and (B) can be applied to a wide range of security-critical issues.
-In the examples below we will show how we achieve some of these goals by utilising type specific languages [Wyvern's ECOOP 2014 paper] in place of domain specific languages and building on top of a capability-based security for the Wyvern module system design [Wyvern's ECOOP 2017 paper].
+Unfortunately, while modern languages provide good support for expressing the low-level design of algorithms and object structures, they do not provide good support for expressing and enforcing design at larger scales.
+Such support must include strong, statically enforced interfaces; good support for the dynamic composition required in modern designs; and statically enforced constraints on how high-level components use each other as well as system resources.
+We know of no programming language that has good support for more than one of these three; no existing language supports the last one well.
 
-Modern languages allow programmers to hide information that is internal to a module, which is useful at small scales of development.
-However, expressing and enforcing design at larger scales requires more:
+### Design-Driven Assurance
 
-* Hiding information at a scale larger than one module [ML's hierarchical modules] and constraining how modules interact [Sullivan's design value of modularity] - while also allowing modules to be loaded and linked dynamically [frameworks].
+Wyvern's goal is to support _design-driven assurance._
+Through mechanisms that express and enforce important aspects of large-scale design, Wyvern enables architects to build in assurance of the properties most critical to their systems.
+Examples of these design properties include:
 
-* Enforcing other forms of architectural constraints, such as requiring map-reduce tasks to be idempotent [Dean and Ghemawat, 2004], or requiring all network communication to use a certain protocol (e.g. HTTP for REST [Roy Fielding, 2000]).
+* Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Frameworks]
 
-Finally, we note that the existing model-based approaches or architecture control languages aim to *express* but not *enforce* architectural constraints - the latter being one of the main goals of Wyvern.
+* Restricting dependencies between modules [Sullivan's design value of modularity], and use of system resources by different modules in the system
+
+* Enforcing architectural constraints such as use of safe libraries [Google's approach to command injection], or restrictions on side effects of a task [MapReduce, Dean and Ghemawat, 2004] or network communication protocols [REST, Roy Fielding, 2000].
+
+### Usability
+
+Important to Wyvern's philosophy is a focus on usability.
+We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Jif].
+On the other hand, Wyvern leverages and builds upon now-standard approaches such as type soundness and memory safety that provide assurance and support for design at the low-level.
+Our enforcement of higher-level design properties uses lightweight, high-leverage mechanisms such as simple type system extensions, reflection, and capabilities.
+These mechanisms are designed to support understandability; to allow engineers to reason locally, even about global properties; and to provide predictable and useful feedback when developers violate design constraints.
+
 
 ### Can't we just extend an existing language?
 
@@ -141,3 +144,10 @@ Random notes below here
 * Architectural constraints (e.g. on sharing of data, or of resource use).
 
 Major industrial languages--we'll take Java as an example--don't even provide the ability to hide information hierarchically (even with Java 9's module support, you can't make a method public to a cluster of packages but private outside that, unless you hide the containing class to).  A few research languages (notably include ML) support hierarchical information hiding, but the module system is static, in that ...
+
+
+Wyvern programming language was originally conceived in 2012 as a "thought experiment" of trying to design a programming language from scratch while prioritising security above all else for every fundamental language design decision.
+While we do prioritise security above programmer productivity and performance, we do not completely abandon the other goals outright as we want to create a language for the modern web (that includes a plethora of connected devices from IoT to Apps).
+
+In the examples below we will show how we achieve some of these goals by utilising type specific languages [Wyvern's ECOOP 2014 paper] in place of domain specific languages and building on top of a capability-based security for the Wyvern module system design [Wyvern's ECOOP 2017 paper].
+
