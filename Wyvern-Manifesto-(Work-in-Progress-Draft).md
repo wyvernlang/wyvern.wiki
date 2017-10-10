@@ -91,7 +91,7 @@ This section goes through the most important concrete aspects of Wyvern's design
 
 TO INSERT.
 
-### Example 2: Modules.
+### Example 2: Modules, Decidability.
 
 TO INSERT.
 
@@ -103,6 +103,13 @@ TO INSERT.
 
 TO INSERT.
 
+### Example 5: Effects (Darya, Aaron).
+
+TO INSERT.
+
+### Example 5: Software Architecture (Selva).
+
+TO INSERT.
 
 ## RATIONALE: How does Wyvern's design derive from the goals and principles?
 
