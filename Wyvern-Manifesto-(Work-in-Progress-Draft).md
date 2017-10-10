@@ -1,4 +1,4 @@
-# Design-Driven Assurance in Wyvern
+# Usable Design-Driven Assurance in Wyvern
 
 ## Motivation
 
@@ -14,10 +14,10 @@ Unfortunately, while modern languages provide good support for expressing the lo
 Such support must include strong, statically enforced interfaces; good support for the dynamic composition required in modern designs; and statically enforced constraints on how high-level components use each other as well as system resources.
 We know of no programming language that has good support for more than one of these three; no existing language supports the last one well.
 
-### Design-Driven Assurance
+### Usable Design-Driven Assurance
 
-Wyvern's goal is to support _design-driven assurance._
-Through mechanisms that express and enforce important aspects of large-scale design, Wyvern enables architects to build in assurance of the properties most critical to their systems.
+Wyvern's goal is to support _usable design-driven assurance._
+Through mechanisms that express and enforce important aspects of large-scale design in a usable way, Wyvern enables architects to build in assurance of the properties most critical to their systems.
 Examples of these design properties include:
 
 * Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Frameworks]
@@ -25,8 +25,6 @@ Examples of these design properties include:
 * Restricting dependencies between modules [Sullivan's design value of modularity], and use of system resources by different modules in the system
 
 * Enforcing architectural constraints such as use of safe libraries [Google's approach to command injection], or restrictions on side effects of a task [MapReduce, Dean and Ghemawat, 2004] or network communication protocols [REST, Roy Fielding, 2000].
-
-### Usability
 
 Important to Wyvern's philosophy is a focus on usability.
 We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Jif].
@@ -55,26 +53,15 @@ Finally, we expect that new languages will be developed and popularized in the f
 The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
 
 
-## Goals
-
-The goal of the Wyvern programming language is to make software engineers more effective when doing large-scale secure software development.
-
-Wyvern does this in three primary ways:
-
-* Allowing engineers to express design constraints that underlie critical system-level properties of the application.
-
-* Providing tools to rigorously enforcing those properties in the implementation of the system.
-
-* Following usability principles to ensure that the facilities above enhance developer productivity rather than interfere with it.
-
-
 ## Design Principles
 
-Wyvern follows the following design principles in order to achieve its goals:
+Wyvern achieves its goals by following a set of design principles derived from three major subfields: programming languages, software engineering, and human-computer interaction.
 
-* Rigorous and powerful properties.  Compare Wyvern's pure data structures to C++'s non-rigorous const.  Also compare them to weaker properties such as final fields.  PL theory to the rescue!
+*Rigorous, powerful properties.*  Compare Wyvern's pure data structures to C++'s non-rigorous const.  Also compare them to weaker properties such as final fields.  PL theory to the rescue!
 
 * Understanding of large-scale development principles.  SE theory to the rescue!
+
+*Usability.*
 
 * Local reasoning.  Design declared locally, enforced globally.  Errors are purely local, except for referring to definitions that either surround or are explicitly referenced in the code that triggered the error.
 
@@ -150,4 +137,15 @@ Wyvern programming language was originally conceived in 2012 as a "thought exper
 While we do prioritise security above programmer productivity and performance, we do not completely abandon the other goals outright as we want to create a language for the modern web (that includes a plethora of connected devices from IoT to Apps).
 
 In the examples below we will show how we achieve some of these goals by utilising type specific languages [Wyvern's ECOOP 2014 paper] in place of domain specific languages and building on top of a capability-based security for the Wyvern module system design [Wyvern's ECOOP 2017 paper].
+
+The goal of the Wyvern programming language is to make software engineers more effective when doing large-scale secure software development.
+
+Wyvern does this in three primary ways:
+
+* Allowing engineers to express design constraints that underlie critical system-level properties of the application.
+
+* Providing tools to rigorously enforcing those properties in the implementation of the system.
+
+* Following usability principles to ensure that the facilities above enhance developer productivity rather than interfere with it.
+
 
