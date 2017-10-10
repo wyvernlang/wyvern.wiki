@@ -1,4 +1,6 @@
-# Motivation
+# Design-Drive Assurance in Wyvern
+
+## Motivation
 
 Modern languages provide good support for writing algorithms and data structures, but they do not provide good support for expressing and enforcing design at larger scale.
 The engineering properties of programs - performance, maintainability, and security, among others - derive from their design [Bass et al., Software Architecture in Practice].
@@ -30,7 +32,7 @@ However, expressing and enforcing design at larger scales requires more:
 
 Finally, we note that the existing model-based approaches or architecture control languages aim to *express* but not *enforce* architectural constraints - the latter being one of the main goals of Wyvern.
 
-## Can't we just extend an existing language?
+### Can't we just extend an existing language?
 
 It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.
 However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.
@@ -50,7 +52,7 @@ Finally, we expect that new languages will be developed and popularized in the f
 The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
 
 
-# Goals
+## Goals
 
 The goal of the Wyvern programming language is to make software engineers more effective when doing large-scale secure software development.
 
@@ -63,7 +65,7 @@ Wyvern does this in three primary ways:
 * Following usability principles to ensure that the facilities above enhance developer productivity rather than interfere with it.
 
 
-# Design Principles
+## Design Principles
 
 Wyvern follows the following design principles in order to achieve its goals:
 
@@ -80,7 +82,7 @@ TODO: More here... also organize into top-level groupings.
 TODO: integrate security here too in a comprehensive way
 
 
-# Scientific Approach
+## Scientific Approach
 
 The following outlines some of the research goals for the Wyvern project.,
 We aim to be very explicit about how we use PL research results in influencing the design of the language.
@@ -92,33 +94,33 @@ TODO: incorporating research in our design
 * Complimentary roles of experiment (Hanenberg-style - see Aug 2017 IEEE Computer article) and qualitative research methods.
 
 
-# Wyvern Examples
+## Wyvern Examples
 
 This section goes through the most important concrete aspects of Wyvern's design by utilising real code examples available on the GitHub "wyvernland/wyvern" repository.
 
-## Example 1: TSL's.
+### Example 1: TSL's.
 
 TO INSERT.
 
-## Example 2: Modules.
+### Example 2: Modules.
 
 TO INSERT.
 
-## Example 3: FFI and Resources.
+### Example 3: FFI and Resources.
 
 TO INSERT.
 
-## Example 4: Interoperability with Java and/or Python.
+### Example 4: Interoperability with Java and/or Python.
 
 TO INSERT.
 
 
-# RATIONALE: How does Wyvern's design derive from the goals and principles?
+## RATIONALE: How does Wyvern's design derive from the goals and principles?
 
 TODO.
 
 
-# FUTURE AND RATIONALE: What is the future for Wyvern, and how does that derive from the goals and principles?
+## FUTURE AND RATIONALE: What is the future for Wyvern, and how does that derive from the goals and principles?
 
 Internet of things - enable (and constrain) interaction between modules in small devices; exist in a larger ecosystem and conform to the ecosystem's rules.
 Enforce limits on devices: the individual connected IoT device would have low level code interacting directly with the hardware and the network.
