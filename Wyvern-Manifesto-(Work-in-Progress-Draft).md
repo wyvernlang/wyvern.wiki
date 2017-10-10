@@ -57,19 +57,15 @@ The designers of those languages need guidance from researchers on how to make t
 
 Wyvern achieves its goals by following a set of design principles derived from three major subfields: programming languages, software engineering, and human-computer interaction.
 
-*Rigorous, powerful properties.*  Compare Wyvern's pure data structures to C++'s non-rigorous const.  Also compare them to weaker properties such as final fields.  PL theory to the rescue!
+**Rigorously enforce powerful properties.**  Compare Wyvern's pure data structures to C++'s non-rigorous const.  Also compare them to weaker properties such as final fields.  Want hard guarantees for properties like security.  PL theory to the rescue!
 
-* Understanding of large-scale development principles.  SE theory to the rescue!
+**Facilitate communication of context-dependent design.**  Architects have to decide what's important.  Effect abstraction is a good example.  Expressing design directly facilitates communication; TSLs help with this.  SE theory to the rescue!
 
-*Usability.*
+**Favor mechanisms that are simple, local, and predictable.**  Usability.
 
 * Local reasoning.  Design declared locally, enforced globally.  Errors are purely local, except for referring to definitions that either surround or are explicitly referenced in the code that triggered the error.
 
 * Predictable.  All checking algorithms should be decidable (thus Julian Mackay's work on decidable type members) so they do not fail in unexpected (and hard-to-solve) ways.  Locality (above) helps with this.  HCI theory to the rescue!
-
-TODO: More here... also organize into top-level groupings.
-
-TODO: integrate security here too in a comprehensive way
 
 
 ## Scientific Approach
