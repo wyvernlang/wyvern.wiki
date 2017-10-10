@@ -72,8 +72,11 @@ TODO: clean up this section.
 FROM MEETING:
 
 [11/10/17, 11:22:27 AM] Alex Potanin: 1. Rigorous enforcement of system-wide properties of heterogenous systems.
+
 [11/10/17, 11:23:33 AM] Alex Potanin: 2. Enabling modular reasoning of properties that can provide global guarantees with clear secure composition and communication rules.
+
 [11/10/17, 11:24:02 AM] Alex Potanin: 3. Prioritising: (1) security; (2) programmer productivity; (3) performance in such order.
+
 [11/10/17, 11:24:56 AM] Alex Potanin: 4. Making every decision and trade off with the support of programmer usability and interviews, empirical studies and scientifically valid evidence in preference to the heuristic justifications.
 
 
