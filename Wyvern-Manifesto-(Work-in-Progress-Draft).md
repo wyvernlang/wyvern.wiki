@@ -67,6 +67,8 @@ Wyvern achieves its goals by following a set of design principles derived from t
 
 * Predictable.  All checking algorithms should be decidable (thus Julian Mackay's work on decidable type members) so they do not fail in unexpected (and hard-to-solve) ways.  Locality (above) helps with this.  HCI theory to the rescue!
 
+TODO: clean up this section.
+
 
 ## Scientific Approach
 
@@ -79,6 +81,7 @@ TODO: incorporating research in our design
 
 * Complimentary roles of experiment (Hanenberg-style - see Aug 2017 IEEE Computer article) and qualitative research methods.
 
+Impact: near-term impact is harder because we are a new PL.  We compensate with high-fidelity prototypes to use in case studies and other evaluations.  And we trade near-term impact for greater long-term impact.
 
 ## Wyvern Examples
 
