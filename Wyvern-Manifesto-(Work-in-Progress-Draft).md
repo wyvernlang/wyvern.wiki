@@ -1,17 +1,22 @@
-# Usable Design-Driven Assurance in Wyvern
+# Design-Driven Assurance in Wyvern
 
 ## Motivation
 
-The Holy Grail of programming language design is to simultaneously support high productivity, assurance, and performance.  Achieving this quest is elusive, however, partly because these characteristics are in conflict: the control of low-level details that is useful for achieving performance can interfere with both productivity and assurance, while proving a complex program correct can be achieved only at very high cost in programmer time.  The Wyvern language aims to achieve very high assurance along with excellent productivity and adequate performance.  We believe Wyvern can achieve a high-water mark in combining these qualities by providing better support for expressing and enforcing large-scale design.
+Wyvern is a new programming language designed from the ground up to support highly productive development of secure software systems.
+While the language is general purpose, we are especially interested in emerging application areas such as the web, mobile devices, and the internet of things.
 
-Support for expressing and enforcing design is important because it drives the engineering properties of programs: issues like performance, maintainability, and security, among others [Bass et al., Software Architecture in Practice].
-Our core observation, grounded in software engineering research and experience, is that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
+Achieving high productivity and high security simultaneously may seem daunting, as there are clear tradeoffs between existing approaches that have been taken to achieve these goals.
+For example, we could seek to increase security by fully specifying a program's intended behavior and security properties and then verifying the code against that specification, but this could be achieve only at very high cost in programmer time.
+
+The key insight behind Wyvern's design is that we can leapfrog current languages both in productivity and security by providing better support for _expressing and enforcing large-scale design_.
+Better support for design is important because design drives the core engineering properties of programs: issues like performance, maintainability, and security, among others [Bass et al., Software Architecture in Practice].
+Our observation, grounded in software engineering research and experience, is that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
 Large programs are by necessity implemented by teams, but making sure that everyone on the team shares a design concept is difficult.
 Even if everyone knows what the design should be, in the course of implementation engineers may discover that this design needs to change, or may make mistakes in implementing it correctly.
 Therefore the design of the software as-implemented commonly diverges from the design as-intended, and as a result it fails to realize the critical engineering properties that the design was intended to achieve.
 
 Unfortunately, while modern languages provide good support for expressing the low-level design of algorithms and object structures, they do not provide good support for expressing and enforcing design at larger scales.
-Such support must include strong, statically enforced interfaces; good support for the dynamic composition required in modern designs; and statically enforced constraints on how high-level components use each other as well as system resources.
+Such support must include, at a minimum: strong, statically enforced interfaces; good support for the dynamic composition required in modern designs; and statically enforced constraints on how high-level components use each other as well as system resources.
 We know of no programming language that has good support for more than one of these three; no existing language supports the last one well.
 
 ### Usable Design-Driven Assurance
@@ -20,16 +25,16 @@ Wyvern's goal is to support _usable design-driven assurance._
 Through mechanisms that express and enforce important aspects of large-scale design in a usable way, Wyvern enables architects to build in assurance of the properties most critical to their systems.
 Examples of these design properties include:
 
-* Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Frameworks]
+* Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Object-Oriented Frameworks]
 
-* Restricting dependencies between modules [Sullivan's design value of modularity], and use of system resources by different modules in the system
+* Restricting dependencies between modules [Sullivan's design value of modularity], and use of system resources by different modules in the system [Googla's Caja]
 
 * Enforcing architectural constraints such as use of safe libraries [Google's approach to command injection], or restrictions on side effects of a task [MapReduce, Dean and Ghemawat, 2004] or network communication protocols [REST, Roy Fielding, 2000].
 
 Important to Wyvern's philosophy is a focus on usability.
 We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Jif].
 On the other hand, Wyvern leverages and builds upon now-standard approaches such as type soundness and memory safety that provide assurance and support for design at the low-level.
-Our enforcement of higher-level design properties uses lightweight, high-leverage mechanisms such as simple type system extensions, reflection, and capabilities.
+Our enforcement of higher-level design properties uses lightweight, high-leverage mechanisms such as simple type system extensions, restricted reflection, and capabilities.
 These mechanisms are designed to support understandability; to allow engineers to reason locally, even about global properties; and to provide predictable and useful feedback when developers violate design constraints.
 
 
@@ -51,7 +56,11 @@ We benefit not only from a larger design space, but from a team that has experti
 
 Finally, we expect that new languages will be developed and popularized in the future, as they have throughout computing history thus far.
 The designers of those languages need guidance from researchers on how to make these languages fundamentally, not just incrementally, better.
+We hope that Wyvern's design will add to the set of guidance from which future language designs can draw.
 
+-----
+Work in progress below here
+-----
 
 ## Design Principles
 
