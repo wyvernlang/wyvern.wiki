@@ -6,7 +6,7 @@ Wyvern is a new programming language designed from the ground up to support high
 While the language is general purpose, we are especially interested in emerging application areas such as the web, mobile devices, and the internet of things.
 
 Achieving high productivity and high security simultaneously may seem daunting, as there are clear tradeoffs between existing approaches that have been taken to achieve these goals.
-For example, we could seek to increase security by fully specifying a program's intended behavior and security properties and then verifying the code against that specification, but this could be achieve only at very high cost in programmer time.
+For example, we could seek to increase security by fully specifying a program's intended behavior and security properties and then verifying the code against that specification, but this could be achieved only at very high cost in programmer time.
 
 The key insight of Wyvern is that we can leapfrog current languages both in productivity and security by providing better support for _expressing and enforcing large-scale design_.
 Better support for design is important because design drives the core engineering properties of programs: issues like performance, maintainability, and security, among others [Bass et al., Software Architecture in Practice].
@@ -23,7 +23,7 @@ Wyvern's goal is to support _usable design-driven assurance._
 Through mechanisms that express and enforce important aspects of large-scale design in a usable way, Wyvern enables architects to build in assurance of the properties most critical to their systems.
 Examples of expressing and enforcing design include:
 
-* Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Object-Oriented Frameworks]
+* Hiding information at a scale larger than single modules [ML's hierarchical modules], while also allowing modules to be multiply instantiated and dynamically linked [Object-Oriented Frameworks].
 
 * Enforcing architectural constraints such as restricted dependencies between modules [Sullivan's design value of modularity], limits on how system resources are used [Google's Caja], or restrictions on the side effects of a task [MapReduce, Dean and Ghemawat, 2004].
 
@@ -63,4 +63,4 @@ Wyvern's design benefits from an interdisciplinary perspective.
 As programming language researchers, we design in deep properties that provide high reasoning leverage, such as supporting transitive immutability [ICSE] rather than weaker restrictions such as read-only references or final fields.
 From software engineering we draw an understanding of what issues impact engineering at scale, such as the architectural structure of an application.
 Human-computer interaction leads us to focus on usability [ICSE] and ensure that the unique features of Wyvern are motivated by real software development tasks.
-This perspective enables us to create a language that is usable by humans, yet is also principled in design and will high-impact on the software development world.
+This perspective enables us to create a language that is usable by humans, yet is also principled in design and will have high-impact on the software development world.
