@@ -1,5 +1,7 @@
 Welcome to the Wyvern wiki!
 
+Please start with our introduction to the motivation and design of Wyvern - [[Wyvern: A Language for Usable Design Driven Assurance]]
+
 Read about:
 
  * [[Tool Engineering]]
