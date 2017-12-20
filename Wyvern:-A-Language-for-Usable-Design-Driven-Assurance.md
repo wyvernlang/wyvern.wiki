@@ -9,7 +9,7 @@ Achieving high productivity and high security simultaneously may seem daunting, 
 For example, we could seek to increase security by fully specifying a program's intended behavior and security properties and then verifying the code against that specification, but this could be achieved only at very high cost in programmer time.
 
 The key insight of Wyvern is that we can leapfrog current languages both in productivity and security by providing better support for _expressing and enforcing large-scale design_.
-Better support for design is important because design drives the core engineering properties of programs: issues like performance, maintainability, and security, among others [Bass et al., 2012](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC).
+Better support for design is important because design drives the core engineering properties of programs: issues like performance, maintainability, and security, among others [[Bass et al., 2012](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC)].
 Our observation, grounded in software engineering research and experience, is that as programs grow in scale and complexity, ensuring fidelity to design becomes more critical yet also more difficult.
 Large programs are by necessity implemented by teams, but making sure that everyone on the team shares a design concept is difficult.
 Even if everyone knows what the design should be, in the course of implementation engineers may discover that this design needs to change, or may make mistakes in implementing it correctly.
@@ -25,9 +25,9 @@ Examples of expressing and enforcing design include:
 
 * Hiding information at a scale larger than single modules (e.g. as supported in Standard ML's module system), while also allowing modules to be multiply instantiated and dynamically linked (as is common in Object-Oriented Frameworks).
 
-* Enforcing architectural constraints such as restricted dependencies between modules [Sullivan et al., 2001](https://dl.acm.org/citation.cfm?id=503224), limits on how system resources are used [Google's Caja](https://developers.google.com/caja/), or restrictions on the side effects of a task [Dean and Ghemawat, 2004](https://www.usenix.org/legacy/events/osdi04/tech/dean.html).
+* Enforcing architectural constraints such as restricted dependencies between modules [[Sullivan et al., 2001](https://dl.acm.org/citation.cfm?id=503224)], limits on how system resources are used [[Google's Caja](https://developers.google.com/caja/)], or restrictions on the side effects of a task [[Dean and Ghemawat, 2004](https://www.usenix.org/legacy/events/osdi04/tech/dean.html)].
 
-* Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface [HTML/CSS], or notation that is appropriate to a specific engineering task, such as representing the deployment architecture of a software system [Bass et al., 2012].
+* Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface [HTML/CSS], or notation that is appropriate to a specific engineering task, such as representing the deployment architecture of a software system [[Bass et al., 2012](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC)].
 
 Important to Wyvern's philosophy is a focus on usability.
 We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Myers, 1999].
