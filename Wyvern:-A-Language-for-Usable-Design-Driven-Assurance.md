@@ -25,7 +25,7 @@ Examples of expressing and enforcing design include:
 
 * Hiding information at a scale larger than single modules (e.g. as supported in Standard ML's module system), while also allowing modules to be multiply instantiated and dynamically linked (as is common in Object-Oriented Frameworks).
 
-* Enforcing architectural constraints such as restricted dependencies between modules (e.g. as analyzed by [Sullivan et al](https://dl.acm.org/citation.cfm?id=503224)), limits on how system resources are used (e.g. as in [Google's Caja](https://developers.google.com/caja/)), or restrictions on the side effects of a task (e.g. as in [MapReduce](https://www.usenix.org/legacy/events/osdi04/tech/dean.html).
+* Enforcing architectural constraints such as restricted dependencies between modules (e.g. as analyzed by [Sullivan et al](https://dl.acm.org/citation.cfm?id=503224)), limits on how system resources are used (e.g. as in [Google's Caja](https://developers.google.com/caja/)), or restrictions on the side effects of a task (e.g. as in [MapReduce](https://www.usenix.org/legacy/events/osdi04/tech/dean.html)).
 
 * Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface [HTML/CSS], or notation that is appropriate to a specific engineering task, such as representing the [deployment architecture of a software system](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC).
 
