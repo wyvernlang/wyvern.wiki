@@ -35,7 +35,7 @@ On the other hand, Wyvern leverages and builds upon now-standard approaches such
 
 In addition to these conventional approaches, Wyvern's expression and enforcement of higher-level design properties uses a number of novel lightweight, high-leverage mechanisms:
 
-* A first-class module system supporting abstract types, building on the DOT type theory underlying Scala but also improving on it via extensions that make typechecking decidable [Draft paper available on request].
+* A first-class module system supporting abstract types, building on the DOT type theory underlying Scala but also improving on it via extensions that make typechecking decidable [Draft paper available on request via email to [Alex Potanin](mailto:alex@ecs.vuw.ac.nz)].
  
 * A capability safe language design, supporting a least-privilege approach to security and enabling architects to enforce a number of important design constraints [Melicher et al., 2017].
 
