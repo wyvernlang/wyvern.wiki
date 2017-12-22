@@ -27,7 +27,7 @@ Examples of expressing and enforcing design include:
 
 * Enforcing architectural constraints such as restricted dependencies between modules (e.g. as analyzed by [Sullivan et al](https://dl.acm.org/citation.cfm?id=503224)), limits on how system resources are used (e.g. as in [Google's Caja](https://developers.google.com/caja/)), or restrictions on the side effects of a task (e.g. as in [MapReduce](https://www.usenix.org/legacy/events/osdi04/tech/dean.html)).
 
-* Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface [HTML/CSS], or notation that is appropriate to a specific engineering task, such as representing the [deployment architecture of a software system](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC).
+* Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface (e.g. as in [HTML/CSS](https://www.w3.org/html/)), or notation that is appropriate to a specific engineering task, such as representing the [deployment architecture of a software system](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC).
 
 Important to Wyvern's philosophy is a focus on usability.
 We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Myers, 1999](https://dl.acm.org/citation.cfm?id=292540.292561).
@@ -49,7 +49,7 @@ In addition to these conventional approaches, Wyvern's expression and enforcemen
 It would be convenient to modify existing languages to make them better support large-scale design, and indeed some of the work in our research groups (and much excellent work elsewhere) focuses on this goal.
 However, fundamental limitations of today's languages mean that we cannot solve these problems as add-ons as successfully as if we design a language from scratch.
 For example, capability-safety is one innovation we are applying in Wyvern.
-Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [Mettler et al., 2010], a barrier to use almost as large as adopting a new language.
+Prior research has explored making existing statically-typed languages capability-safe, but with significant design compromises: the standard libraries have to be redesigned [[Mettler et al., 2010](https://people.eecs.berkeley.edu/~daw/papers/joe-e-ndss10.pdf)], a barrier to use almost as large as adopting a new language.
 With a newly designed language, we can focus on solutions to the problem that not only solve the problem more elegantly, but also increase usability by staying closer to today's engineering practice.
 
 Furthermore, capability safety is just one example; module systems, extensible notation, and means of reasoning about state are all areas where we believe that a from-scratch language design can make fundamental advances over building on today's languages.
