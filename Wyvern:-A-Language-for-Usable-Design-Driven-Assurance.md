@@ -30,18 +30,18 @@ Examples of expressing and enforcing design include:
 * Expressing designs in notation that is appropriate to a specific domain, such as the layout and style of a user interface [HTML/CSS], or notation that is appropriate to a specific engineering task, such as representing the [deployment architecture of a software system](https://books.google.com/books/about/Software_Architecture_in_Practice.html?id=-II73rBDXCYC).
 
 Important to Wyvern's philosophy is a focus on usability.
-We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Myers, 1999].
+We eschew full proofs as well as powerful, but difficult-to-use type systems such as information flow types [Myers, 1999](https://dl.acm.org/citation.cfm?id=292540.292561).
 On the other hand, Wyvern leverages and builds upon now-standard approaches such as type soundness and memory safety that provide assurance and support for design at the low-level.
 
 In addition to these conventional approaches, Wyvern's expression and enforcement of higher-level design properties uses a number of novel lightweight, high-leverage mechanisms:
 
 * A first-class module system supporting abstract types, building on the DOT type theory underlying Scala but also improving on it via extensions that make typechecking decidable [Draft paper available on request via email to [Alex Potanin](mailto:alex@ecs.vuw.ac.nz)].
  
-* A capability safe language design, supporting a least-privilege approach to security and enabling architects to enforce a number of important design constraints [Melicher et al., 2017].
+* A capability safe language design, supporting a least-privilege approach to security and enabling architects to enforce a number of important design constraints [Melicher et al., 2017](http://drops.dagstuhl.de/opus/frontdoor.php?source_opus=7270) or [personal home page link](http://homepages.ecs.vuw.ac.nz/~alex/files/MelicherShiPotaninAldrichECOOP2017.pdf).
 
-* Types that describe immutability and the effects of operations in a highly usable way [Coblenz et al., 2017]
+* Types that describe immutability and the effects of operations in a highly usable way [Coblenz et al., 2017](https://dl.acm.org/citation.cfm?id=3097428) or [personal home page link](http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf).
 
-* Support for modular language extensions as libraries, allowing developers to express design in domain-specific or task-specific notation [Omar et al., 2014].
+* Support for modular language extensions as libraries, allowing developers to express design in domain-specific or task-specific notation [Omar et al., 2014](https://link.springer.com/chapter/10.1007/978-3-662-44202-9_5) or [personal home page link](http://homepages.ecs.vuw.ac.nz/~alex/files/OmarKurilovaNistorChungPotaninAldrichECOOP2014.pdf).
 
 
 ### Can't we just extend an existing language?
@@ -68,4 +68,3 @@ This perspective enables us to create a language that is usable by humans, yet i
 ### More on Wyvern coming soon!
 
 This page is intended to motivate and introduce the ideas behind the design of Wyvern, but there is much more to say.  We will add links here to more detailed information on various aspects of Wyvern's design in the near future.
-
