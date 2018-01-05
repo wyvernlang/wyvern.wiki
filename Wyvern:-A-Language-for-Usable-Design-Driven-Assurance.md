@@ -62,7 +62,7 @@ The sum is greater than the parts, and making all of these advances while also d
 Wyvern's design benefits from an interdisciplinary perspective.
 As programming language researchers, we design in deep properties that provide high reasoning leverage, such as supporting transitive immutability [[Coblenz et al., 2016](https://dl.acm.org/citation.cfm?id=2884798)] rather than weaker restrictions such as read-only references or final fields.
 From software engineering we draw an understanding of what issues impact engineering at scale, such as the architectural structure of an application.
-Human-computer interaction leads us to focus on usability [(http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf))] and ensure that the unique features of Wyvern are motivated by real software development tasks.
+Human-computer interaction leads us to focus on usability [[Coblenz et al., 2017](http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf))] and ensure that the unique features of Wyvern are motivated by real software development tasks.
 This perspective enables us to create a language that is usable by humans, yet is also principled in design and will have high-impact on the software development world.
 
 ### More on Wyvern
