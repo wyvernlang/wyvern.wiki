@@ -39,9 +39,9 @@ In addition to these conventional approaches, Wyvern's expression and enforcemen
  
 * A capability safe language design, supporting a least-privilege approach to security and enabling architects to enforce a number of important design constraints [[Melicher et al., 2017](http://drops.dagstuhl.de/opus/frontdoor.php?source_opus=7270)].
 
-* Types that describe immutability and the effects of operations in a highly usable way [[Coblenz et al., 2017](https://dl.acm.org/citation.cfm?id=3097428) or [personal home page link](http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf)].
+* Types that describe immutability and the effects of operations in a highly usable way [[Coblenz et al., 2017](http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf)].
 
-* Support for modular language extensions as libraries, allowing developers to express design in domain-specific or task-specific notation [[Omar et al., 2014](https://link.springer.com/chapter/10.1007/978-3-662-44202-9_5) or [personal home page link](http://homepages.ecs.vuw.ac.nz/~alex/files/OmarKurilovaNistorChungPotaninAldrichECOOP2014.pdf)].
+* Support for modular language extensions as libraries, allowing developers to express design in domain-specific or task-specific notation [[Omar et al., 2014](http://homepages.ecs.vuw.ac.nz/~alex/files/OmarKurilovaNistorChungPotaninAldrichECOOP2014.pdf)].
 
 
 ### Can't we just extend an existing language?
@@ -60,11 +60,13 @@ The sum is greater than the parts, and making all of these advances while also d
 ### Interdisciplinary Language Design
 
 Wyvern's design benefits from an interdisciplinary perspective.
-As programming language researchers, we design in deep properties that provide high reasoning leverage, such as supporting transitive immutability [[Coblenz et al., 2016](https://dl.acm.org/citation.cfm?id=2884798) (also [available via personal home page](http://www.cs.cmu.edu/~mcoblenz/))] rather than weaker restrictions such as read-only references or final fields.
+As programming language researchers, we design in deep properties that provide high reasoning leverage, such as supporting transitive immutability [[Coblenz et al., 2016](https://dl.acm.org/citation.cfm?id=2884798)] rather than weaker restrictions such as read-only references or final fields.
 From software engineering we draw an understanding of what issues impact engineering at scale, such as the architectural structure of an application.
-Human-computer interaction leads us to focus on usability [[Coblenz et al., 2017](https://dl.acm.org/citation.cfm?id=3097428) (or [personal home page link](http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf))] and ensure that the unique features of Wyvern are motivated by real software development tasks.
+Human-computer interaction leads us to focus on usability [(http://www.cs.cmu.edu/~mcoblenz/glacier-preprint.pdf))] and ensure that the unique features of Wyvern are motivated by real software development tasks.
 This perspective enables us to create a language that is usable by humans, yet is also principled in design and will have high-impact on the software development world.
 
-### More on Wyvern coming soon!
+### More on Wyvern
 
-This page is intended to motivate and introduce the ideas behind the design of Wyvern, but there is much more to say.  We will add links here to more detailed information on various aspects of Wyvern's design in the near future.
+You can find publications and project members at the [Wyvern home page](http://www.cs.cmu.edu/~aldrich/wyvern/).
+
+While this page is intended to motivate and introduce the ideas behind the design of Wyvern, there is much more to say.  We will add links here to more detailed information on various aspects of Wyvern's design in the near future, as well as a tutorial.
