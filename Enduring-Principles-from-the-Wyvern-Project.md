@@ -15,6 +15,9 @@ What enduring principles can we learn from the Wyvern project?  This page is int
   - the architect should choose on a per program (or sometimes per-module) basis
   - this principle is not really implemented well at all right now
 
+* Capability safety
+  - Goal: (usable) security, engineering
+
 # Language dynamic semantics
 
 * Can run programs that don't typecheck
